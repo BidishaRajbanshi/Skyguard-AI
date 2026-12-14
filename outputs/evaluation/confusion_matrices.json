@@ -1,0 +1,42 @@
+{
+  "rule_based": {
+    "row": {
+      "tp": 23,
+      "fp": 94,
+      "fn": 71,
+      "tn": 4225
+    },
+    "cell": {
+      "tp": 22,
+      "fp": 98,
+      "fn": 72,
+      "tn": 13047
+    },
+    "missing_observation": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 4413
+    }
+  },
+  "isolation_forest": {
+    "row": {
+      "tp": 1,
+      "fp": 4,
+      "fn": 93,
+      "tn": 4315
+    },
+    "cell": {
+      "tp": 1,
+      "fp": 14,
+      "fn": 93,
+      "tn": 13131
+    },
+    "missing_observation": {
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 4413
+    }
+  }
+}

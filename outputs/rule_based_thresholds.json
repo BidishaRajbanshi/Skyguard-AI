@@ -1,0 +1,51 @@
+{
+  "plausibility_limits": {
+    "temp": [
+      -40.0,
+      55.0
+    ],
+    "rhum": [
+      0.0,
+      100.0
+    ],
+    "pres": [
+      870.0,
+      1085.0
+    ]
+  },
+  "jump_thresholds": {
+    "temp": 5.0,
+    "rhum": 20.0,
+    "pres": 5.0
+  },
+  "flatline_min_hours": 12,
+  "flatline_tolerance": 0.0,
+  "expected_interval": "0 days 01:00:00",
+  "severity_definition": {
+    "high": "physically impossible value - unusable without correction",
+    "medium": "value missing/unparseable, or an extreme single-interval step - review",
+    "low": "pattern-based candidate (e.g. flatline) that may be natural - review when persistent"
+  },
+  "field_metadata": {
+    "time": {
+      "meaning": "observation timestamp",
+      "units": "ISO-like datetime, hourly",
+      "provenance": "from source CSV, confirmed by Stage 1 inspection"
+    },
+    "temp": {
+      "meaning": "air temperature",
+      "units": "degrees Celsius (assumed)",
+      "provenance": "from source CSV; no source documentation available"
+    },
+    "rhum": {
+      "meaning": "relative humidity",
+      "units": "percent (assumed, values within 0-100 support this)",
+      "provenance": "from source CSV; no source documentation available"
+    },
+    "pres": {
+      "meaning": "pressure-related field (interpretation UNCONFIRMED)",
+      "units": "hPa (ASSUMED, UNCONFIRMED)",
+      "provenance": "UNCONFIRMED. Values cluster around 1014 which is consistent with sea-level / reduced pressure, so this may be a derived or reanalysis product rather than a raw station barometer reading. Do not present it as raw station pressure without evidence."
+    }
+  }
+}

@@ -1,0 +1,226 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d7" for="edge" attr.name="coverage_fraction" attr.type="double"/>
+<key id="d6" for="edge" attr.name="observation_count" attr.type="long"/>
+<key id="d5" for="node" attr.name="description" attr.type="string"/>
+<key id="d4" for="node" attr.name="measured" attr.type="string"/>
+<key id="d3" for="node" attr.name="units" attr.type="string"/>
+<key id="d2" for="node" attr.name="var_name" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="bipartition" attr.type="long"/>
+<graph edgedefault="undirected"><node id="INI0000VOBL">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOMM">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOHS">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOCI">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOTV">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOCL">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOMY">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOGO">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOTK">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOAR">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOSM">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOTP">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="temp">
+  <data key="d0">1</data>
+  <data key="d1">variable</data>
+  <data key="d2">Temperature</data>
+  <data key="d3">degC</data>
+  <data key="d4">direct</data>
+  <data key="d5">Air temperature (2 m)</data>
+</node>
+<node id="rhum">
+  <data key="d0">1</data>
+  <data key="d1">variable</data>
+  <data key="d2">Relative humidity</data>
+  <data key="d3">percent</data>
+  <data key="d4">derived_or_direct</data>
+  <data key="d5">Relative humidity; derived (Code D) from temperature + dew point where applicable</data>
+</node>
+<node id="pressure_altimeter_hpa">
+  <data key="d0">1</data>
+  <data key="d1">variable</data>
+  <data key="d2">Pressure (altimeter)</data>
+  <data key="d3">hPa</data>
+  <data key="d4">direct</data>
+  <data key="d5">Pressure reduced to mean sea level (altimeter column, hPa)</data>
+</node>
+<edge source="INI0000VOBL" target="temp">
+  <data key="d6">17396</data>
+  <data key="d7">0.9998853079481592</data>
+</edge>
+<edge source="INI0000VOBL" target="rhum">
+  <data key="d6">17396</data>
+  <data key="d7">0.9998853079481592</data>
+</edge>
+<edge source="INI0000VOBL" target="pressure_altimeter_hpa">
+  <data key="d6">17396</data>
+  <data key="d7">0.9998853079481592</data>
+</edge>
+<edge source="INI0000VOMM" target="temp">
+  <data key="d6">17395</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOMM" target="rhum">
+  <data key="d6">17396</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOMM" target="pressure_altimeter_hpa">
+  <data key="d6">17367</data>
+  <data key="d7">0.9983952315451627</data>
+</edge>
+<edge source="INI0000VOHS" target="temp">
+  <data key="d6">16262</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOHS" target="rhum">
+  <data key="d6">16264</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOHS" target="pressure_altimeter_hpa">
+  <data key="d6">16264</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOCI" target="temp">
+  <data key="d6">16363</data>
+  <data key="d7">0.9996538994000923</data>
+</edge>
+<edge source="INI0000VOCI" target="rhum">
+  <data key="d6">16371</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOCI" target="pressure_altimeter_hpa">
+  <data key="d6">16299</data>
+  <data key="d7">0.998846331333641</data>
+</edge>
+<edge source="INI0000VOTV" target="temp">
+  <data key="d6">17517</data>
+  <data key="d7">0.9997705632671791</data>
+</edge>
+<edge source="INI0000VOTV" target="rhum">
+  <data key="d6">17524</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOTV" target="pressure_altimeter_hpa">
+  <data key="d6">17514</data>
+  <data key="d7">0.9995411265343581</data>
+</edge>
+<edge source="INI0000VOCL" target="temp">
+  <data key="d6">17480</data>
+  <data key="d7">0.9997705895847672</data>
+</edge>
+<edge source="INI0000VOCL" target="rhum">
+  <data key="d6">17481</data>
+  <data key="d7">0.9998852947923835</data>
+</edge>
+<edge source="INI0000VOCL" target="pressure_altimeter_hpa">
+  <data key="d6">17479</data>
+  <data key="d7">0.9995411791695343</data>
+</edge>
+<edge source="INI0000VOMY" target="temp">
+  <data key="d6">7609</data>
+  <data key="d7">0.9997619047619047</data>
+</edge>
+<edge source="INI0000VOMY" target="rhum">
+  <data key="d6">7608</data>
+  <data key="d7">0.9995238095238095</data>
+</edge>
+<edge source="INI0000VOMY" target="pressure_altimeter_hpa">
+  <data key="d6">7614</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOGO" target="temp">
+  <data key="d6">10617</data>
+  <data key="d7">0.9973804846103471</data>
+</edge>
+<edge source="INI0000VOGO" target="rhum">
+  <data key="d6">10607</data>
+  <data key="d7">0.9964636542239685</data>
+</edge>
+<edge source="INI0000VOGO" target="pressure_altimeter_hpa">
+  <data key="d6">10635</data>
+  <data key="d7">0.9985592665356909</data>
+</edge>
+<edge source="INI0000VOTK" target="temp">
+  <data key="d6">6677</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOTK" target="rhum">
+  <data key="d6">6677</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOTK" target="pressure_altimeter_hpa">
+  <data key="d6">6676</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOAR" target="temp">
+  <data key="d6">4081</data>
+  <data key="d7">0.9968066814050602</data>
+</edge>
+<edge source="INI0000VOAR" target="rhum">
+  <data key="d6">4081</data>
+  <data key="d7">0.9968066814050602</data>
+</edge>
+<edge source="INI0000VOAR" target="pressure_altimeter_hpa">
+  <data key="d6">4079</data>
+  <data key="d7">0.9965610415131417</data>
+</edge>
+<edge source="INI0000VOSM" target="temp">
+  <data key="d6">5732</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOSM" target="rhum">
+  <data key="d6">5732</data>
+  <data key="d7">0.9997157475838545</data>
+</edge>
+<edge source="INI0000VOSM" target="pressure_altimeter_hpa">
+  <data key="d6">5732</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOTP" target="temp">
+  <data key="d6">10228</data>
+  <data key="d7">0.9998283556470993</data>
+</edge>
+<edge source="INI0000VOTP" target="rhum">
+  <data key="d6">10228</data>
+  <data key="d7">1.0</data>
+</edge>
+<edge source="INI0000VOTP" target="pressure_altimeter_hpa">
+  <data key="d6">10229</data>
+  <data key="d7">1.0</data>
+</edge>
+</graph></graphml>

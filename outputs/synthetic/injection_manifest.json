@@ -1,0 +1,575 @@
+{
+  "generator": "SkyGuard AI anomaly_injection",
+  "seed": 42,
+  "input": {
+    "n_rows_in": 8784,
+    "n_rows_out": 8778,
+    "columns": [
+      "time",
+      "temp",
+      "rhum",
+      "pres"
+    ],
+    "time_min": "2024-01-01 00:00:00",
+    "time_max": "2024-12-31 23:00:00"
+  },
+  "config": {
+    "allow_overlap": false,
+    "min_clean_fraction": 0.7,
+    "fixed_starts_used": false,
+    "specs": {
+      "spike_up": {
+        "count": 5,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 10.0,
+        "magnitude_max": 25.0,
+        "duration_min": 1,
+        "duration_max": 1,
+        "direction": 1
+      },
+      "spike_down": {
+        "count": 5,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 10.0,
+        "magnitude_max": 25.0,
+        "duration_min": 1,
+        "duration_max": 1,
+        "direction": 1
+      },
+      "drift": {
+        "count": 3,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 2.0,
+        "magnitude_max": 8.0,
+        "duration_min": 12,
+        "duration_max": 24,
+        "direction": 1
+      },
+      "flatline": {
+        "count": 4,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 0.0,
+        "magnitude_max": 0.0,
+        "duration_min": 6,
+        "duration_max": 12,
+        "direction": 1
+      },
+      "noise": {
+        "count": 4,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 1.0,
+        "magnitude_max": 5.0,
+        "duration_min": 3,
+        "duration_max": 6,
+        "direction": 1
+      },
+      "missing_block": {
+        "count": 3,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 0.0,
+        "magnitude_max": 0.0,
+        "duration_min": 4,
+        "duration_max": 8,
+        "direction": 1
+      },
+      "communication_gap": {
+        "count": 2,
+        "variables": [
+          "temp",
+          "rhum",
+          "pres"
+        ],
+        "magnitude_min": 0.0,
+        "magnitude_max": 0.0,
+        "duration_min": 2,
+        "duration_max": 4,
+        "direction": 1
+      }
+    }
+  },
+  "events": [
+    {
+      "event_id": "E001",
+      "fault_type": "spike_up",
+      "start_time": "2024-02-02 15:00:00",
+      "end_time": "2024-02-02 15:00:00",
+      "start_row": 783,
+      "duration_hours": 1,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "magnitude": 15.556896,
+        "variable": "pres",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E002",
+      "fault_type": "spike_up",
+      "start_time": "2024-08-27 13:00:00",
+      "end_time": "2024-08-27 13:00:00",
+      "start_row": 5749,
+      "duration_hours": 1,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "magnitude": 17.043337,
+        "variable": "rhum",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E003",
+      "fault_type": "spike_up",
+      "start_time": "2024-06-07 11:00:00",
+      "end_time": "2024-06-07 11:00:00",
+      "start_row": 3803,
+      "duration_hours": 1,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "magnitude": 12.84207,
+        "variable": "pres",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E004",
+      "fault_type": "spike_up",
+      "start_time": "2024-02-01 10:00:00",
+      "end_time": "2024-02-01 10:00:00",
+      "start_row": 754,
+      "duration_hours": 1,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "magnitude": 11.948823,
+        "variable": "pres",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E005",
+      "fault_type": "spike_up",
+      "start_time": "2024-03-14 17:00:00",
+      "end_time": "2024-03-14 17:00:00",
+      "start_row": 1769,
+      "duration_hours": 1,
+      "variables": [
+        "temp"
+      ],
+      "params": {
+        "magnitude": 17.135574,
+        "variable": "temp",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E006",
+      "fault_type": "spike_down",
+      "start_time": "2024-07-11 16:00:00",
+      "end_time": "2024-07-11 16:00:00",
+      "start_row": 4624,
+      "duration_hours": 1,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "magnitude": 13.40364,
+        "variable": "pres",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E007",
+      "fault_type": "spike_down",
+      "start_time": "2024-09-26 06:00:00",
+      "end_time": "2024-09-26 06:00:00",
+      "start_row": 6462,
+      "duration_hours": 1,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "magnitude": 20.04721,
+        "variable": "pres",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E008",
+      "fault_type": "spike_down",
+      "start_time": "2024-09-19 14:00:00",
+      "end_time": "2024-09-19 14:00:00",
+      "start_row": 6302,
+      "duration_hours": 1,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "magnitude": 16.557279,
+        "variable": "pres",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E009",
+      "fault_type": "spike_down",
+      "start_time": "2024-07-06 20:00:00",
+      "end_time": "2024-07-06 20:00:00",
+      "start_row": 4508,
+      "duration_hours": 1,
+      "variables": [
+        "temp"
+      ],
+      "params": {
+        "magnitude": 22.490173,
+        "variable": "temp",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E010",
+      "fault_type": "spike_down",
+      "start_time": "2024-11-03 08:00:00",
+      "end_time": "2024-11-03 08:00:00",
+      "start_row": 7376,
+      "duration_hours": 1,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "magnitude": 20.503977,
+        "variable": "rhum",
+        "n_cells_changed": 1
+      }
+    },
+    {
+      "event_id": "E011",
+      "fault_type": "drift",
+      "start_time": "2024-05-15 10:00:00",
+      "end_time": "2024-05-16 03:00:00",
+      "start_row": 3250,
+      "duration_hours": 18,
+      "variables": [
+        "temp"
+      ],
+      "params": {
+        "magnitude": 3.8742,
+        "direction": 1,
+        "variable": "temp",
+        "n_cells_changed": 18
+      }
+    },
+    {
+      "event_id": "E012",
+      "fault_type": "drift",
+      "start_time": "2024-10-12 07:00:00",
+      "end_time": "2024-10-13 06:00:00",
+      "start_row": 6847,
+      "duration_hours": 24,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "magnitude": 6.993559,
+        "direction": 1,
+        "variable": "rhum",
+        "n_cells_changed": 24
+      }
+    },
+    {
+      "event_id": "E013",
+      "fault_type": "drift",
+      "start_time": "2024-10-27 13:00:00",
+      "end_time": "2024-10-28 05:00:00",
+      "start_row": 7213,
+      "duration_hours": 17,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "magnitude": 6.828586,
+        "direction": 1,
+        "variable": "rhum",
+        "n_cells_changed": 17
+      }
+    },
+    {
+      "event_id": "E014",
+      "fault_type": "flatline",
+      "start_time": "2024-06-13 17:00:00",
+      "end_time": "2024-06-14 01:00:00",
+      "start_row": 3953,
+      "duration_hours": 9,
+      "variables": [
+        "temp"
+      ],
+      "params": {
+        "freeze_value": 24.0,
+        "variable": "temp",
+        "n_cells_changed": 8
+      }
+    },
+    {
+      "event_id": "E015",
+      "fault_type": "flatline",
+      "start_time": "2024-07-21 20:00:00",
+      "end_time": "2024-07-22 01:00:00",
+      "start_row": 4868,
+      "duration_hours": 6,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "freeze_value": 1011.0,
+        "variable": "pres",
+        "n_cells_changed": 2
+      }
+    },
+    {
+      "event_id": "E016",
+      "fault_type": "flatline",
+      "start_time": "2024-11-09 22:00:00",
+      "end_time": "2024-11-10 03:00:00",
+      "start_row": 7534,
+      "duration_hours": 6,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "freeze_value": 1016.0,
+        "variable": "pres",
+        "n_cells_changed": 5
+      }
+    },
+    {
+      "event_id": "E017",
+      "fault_type": "flatline",
+      "start_time": "2024-08-19 00:00:00",
+      "end_time": "2024-08-19 06:00:00",
+      "start_row": 5544,
+      "duration_hours": 7,
+      "variables": [
+        "temp"
+      ],
+      "params": {
+        "freeze_value": 23.4,
+        "variable": "temp",
+        "n_cells_changed": 6
+      }
+    },
+    {
+      "event_id": "E018",
+      "fault_type": "noise",
+      "start_time": "2024-09-13 05:00:00",
+      "end_time": "2024-09-13 10:00:00",
+      "start_row": 6149,
+      "duration_hours": 6,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "amplitude": 2.549914,
+        "variable": "rhum",
+        "n_cells_changed": 6
+      }
+    },
+    {
+      "event_id": "E019",
+      "fault_type": "noise",
+      "start_time": "2024-12-21 04:00:00",
+      "end_time": "2024-12-21 06:00:00",
+      "start_row": 8524,
+      "duration_hours": 3,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "amplitude": 3.659403,
+        "variable": "rhum",
+        "n_cells_changed": 3
+      }
+    },
+    {
+      "event_id": "E020",
+      "fault_type": "noise",
+      "start_time": "2024-09-04 23:00:00",
+      "end_time": "2024-09-05 04:00:00",
+      "start_row": 5951,
+      "duration_hours": 6,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "amplitude": 3.274965,
+        "variable": "pres",
+        "n_cells_changed": 6
+      }
+    },
+    {
+      "event_id": "E021",
+      "fault_type": "noise",
+      "start_time": "2024-03-12 04:00:00",
+      "end_time": "2024-03-12 09:00:00",
+      "start_row": 1708,
+      "duration_hours": 6,
+      "variables": [
+        "rhum"
+      ],
+      "params": {
+        "amplitude": 3.538873,
+        "variable": "rhum",
+        "n_cells_changed": 6
+      }
+    },
+    {
+      "event_id": "E022",
+      "fault_type": "missing_block",
+      "start_time": "2024-07-01 02:00:00",
+      "end_time": "2024-07-01 07:00:00",
+      "start_row": 4370,
+      "duration_hours": 6,
+      "variables": [
+        "temp"
+      ],
+      "params": {
+        "variable": "temp",
+        "n_cells_changed": 6
+      }
+    },
+    {
+      "event_id": "E023",
+      "fault_type": "missing_block",
+      "start_time": "2024-02-26 10:00:00",
+      "end_time": "2024-02-26 15:00:00",
+      "start_row": 1354,
+      "duration_hours": 6,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "variable": "pres",
+        "n_cells_changed": 6
+      }
+    },
+    {
+      "event_id": "E024",
+      "fault_type": "missing_block",
+      "start_time": "2024-12-03 09:00:00",
+      "end_time": "2024-12-03 15:00:00",
+      "start_row": 8097,
+      "duration_hours": 7,
+      "variables": [
+        "pres"
+      ],
+      "params": {
+        "variable": "pres",
+        "n_cells_changed": 7
+      }
+    },
+    {
+      "event_id": "E025",
+      "fault_type": "communication_gap",
+      "start_time": "2024-12-20 00:00:00",
+      "end_time": "2024-12-20 02:00:00",
+      "start_row": 8496,
+      "duration_hours": 3,
+      "variables": [
+        "temp",
+        "rhum",
+        "pres"
+      ],
+      "params": {
+        "n_observations_removed": 3
+      }
+    },
+    {
+      "event_id": "E026",
+      "fault_type": "communication_gap",
+      "start_time": "2024-04-29 05:00:00",
+      "end_time": "2024-04-29 07:00:00",
+      "start_row": 2861,
+      "duration_hours": 3,
+      "variables": [
+        "temp",
+        "rhum",
+        "pres"
+      ],
+      "params": {
+        "n_observations_removed": 3
+      }
+    }
+  ],
+  "counts": {
+    "n_events": 26,
+    "events_by_type": {
+      "communication_gap": 2,
+      "drift": 3,
+      "flatline": 4,
+      "missing_block": 3,
+      "noise": 4,
+      "spike_down": 5,
+      "spike_up": 5
+    },
+    "n_label_rows": 155,
+    "labels_by_type": {
+      "communication_gap": 18,
+      "drift": 59,
+      "flatline": 28,
+      "missing_block": 19,
+      "noise": 21,
+      "spike_down": 5,
+      "spike_up": 5
+    },
+    "n_rows_affected": 136,
+    "n_observations_removed": 6,
+    "n_cells_modified": 130,
+    "clean_fraction_actual": 0.984517
+  },
+  "definitions": {
+    "label_granularity": "one row per (timestamp, variable, fault_type, event)",
+    "value_modified": "True iff this fault made the stored cell differ from the pristine original value",
+    "observation_removed": "True when the whole observation (row) was removed, i.e. a simulated communication gap",
+    "combined_row_anomaly": "True for a timestamp when ANY label there has value_modified=True or observation_removed=True",
+    "reconstruction": "original_value always holds the pristine value, so every modification can be reverted"
+  },
+  "files": {
+    "data": "injected_data.csv",
+    "labels": "ground_truth_labels.csv",
+    "manifest": "injection_manifest.json"
+  },
+  "limitations": [
+    "Simulated faults approximate selected scenarios only. They do not establish detection performance on real AWS hardware.",
+    "pres units/provenance are UNCONFIRMED - a synthetic pressure fault is not evidence of a realistic station-level sensor failure.",
+    "Ground-truth labels are evaluation-only and must never be used as detector input features."
+  ]
+}

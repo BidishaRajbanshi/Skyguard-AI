@@ -1,0 +1,616 @@
+{
+  "design": {
+    "test_period": {
+      "start": "2024-07-01 00:00:00",
+      "end": "2024-12-31 23:00:00",
+      "boundary_exclusive": "2024-06-30 23:00:00"
+    },
+    "training": "Stage 5 model trained on PRISTINE Jan-Jun only; never fit on synthetic data or labels",
+    "detectors_on_same_rows": true,
+    "alignment": "timestamp + variable (label 'row' ids ignored)",
+    "labels_used_for": "evaluation only, never features"
+  },
+  "inputs": {
+    "synthetic_csv": {
+      "path": "C:\\Users\\vidis\\Desktop\\SkyGuard-AI\\outputs\\synthetic\\injected_data.csv",
+      "sha256": "a6eab5f49e0197fa6e9ea446732ab94bad28cf72cde4cea6d30f5159ffc583e1"
+    },
+    "labels_csv": {
+      "path": "C:\\Users\\vidis\\Desktop\\SkyGuard-AI\\outputs\\synthetic\\ground_truth_labels.csv",
+      "sha256": "d4e00920f89325781bf5635a83a3caf4c4e45b3bb030bae4e1d4c80e4af62f40"
+    },
+    "manifest": {
+      "path": "C:\\Users\\vidis\\Desktop\\SkyGuard-AI\\outputs\\synthetic\\injection_manifest.json",
+      "sha256": "edb9f8f94d028abecae379739c09490803d4102587544dc7ab64b87b81b82116"
+    },
+    "model": {
+      "path": "C:\\Users\\vidis\\Desktop\\SkyGuard-AI\\outputs\\isolation_forest\\isolation_forest_model.joblib",
+      "sha256": "cb0b293d1391e3f31e0ea2dce6c85d6a821923475931edcaa054b2c5b5e60b09"
+    },
+    "injection_seed": 42,
+    "model_params": {
+      "random_state": 42,
+      "n_estimators": 200,
+      "contamination": 0.01,
+      "features": [
+        "temp",
+        "rhum",
+        "pres"
+      ]
+    }
+  },
+  "threshold_config": {
+    "rule_jump_thresholds": {
+      "temp": 5.0,
+      "rhum": 20.0,
+      "pres": 5.0
+    },
+    "rule_plausibility_limits": {
+      "temp": [
+        -40.0,
+        55.0
+      ],
+      "rhum": [
+        0.0,
+        100.0
+      ],
+      "pres": [
+        870.0,
+        1085.0
+      ]
+    },
+    "flatline_min_hours": 12,
+    "flatline_tolerance": 0.0,
+    "iforest_contamination_note": "contamination sets the decision threshold: scikit-learn assumes this fraction of TRAINING rows are anomalies. It is an assumption we choose, NOT a measured fault rate - real AWS fault prevalence is unknown. It affects which scores count as anomalies, not the anomaly scores themselves."
+  },
+  "counts": {
+    "rows_in_test_slice": 4413,
+    "expected_hourly_slots": 4416,
+    "missing_observations": 3,
+    "faulted_rows": 94,
+    "faulted_cells": 94,
+    "faulted_cells_value_modified": 88,
+    "labels_in_period": 103,
+    "labels_by_type": {
+      "drift": 41,
+      "flatline": 19,
+      "noise": 15,
+      "missing_block": 13,
+      "communication_gap": 9,
+      "spike_down": 5,
+      "spike_up": 1
+    }
+  },
+  "conventions": {
+    "precision": "TP/(TP+FP); 0.0 when no alarms were raised",
+    "recall": "TP/(TP+FN); 0.0 when there are no actual positives",
+    "f1": "2*precision*recall/(precision+recall); 0.0 when both are 0",
+    "specificity": "TN/(TN+FP); 0.0 when there are no actual negatives",
+    "fpr": "FP/(FP+TN) - DENOMINATOR IS ACTUAL NEGATIVES (clean rows/cells); 0.0 when there are none",
+    "double_counting": "overlapping labels on one cell count as ONE actual positive",
+    "missing_level": "communication gaps are evaluated as timestamp-presence detections, separately from value detectors"
+  },
+  "sanity_check_hand_example": {
+    "tp": 2,
+    "fp": 1,
+    "fn": 1,
+    "tn": 4,
+    "precision": 0.6666666666666666,
+    "recall": 0.6666666666666666,
+    "f1": 0.6666666666666666,
+    "specificity": 0.8,
+    "fpr": 0.2,
+    "expected": {
+      "precision": 0.6666666666666666,
+      "recall": 0.6666666666666666,
+      "f1": 0.6666666666666666,
+      "specificity": 0.8,
+      "fpr": 0.2
+    }
+  },
+  "overall_metrics": [
+    {
+      "detector": "rule_based",
+      "level": "row",
+      "tp": 23,
+      "fp": 94,
+      "fn": 71,
+      "tn": 4225,
+      "precision": 0.19658119658119658,
+      "recall": 0.24468085106382978,
+      "f1": 0.21800947867298578,
+      "specificity": 0.9782357027089604,
+      "fpr": 0.021764297291039594,
+      "n_universe": 4413,
+      "n_actual_positives": 94,
+      "n_predicted_positives": 117
+    },
+    {
+      "detector": "rule_based",
+      "level": "cell",
+      "tp": 22,
+      "fp": 98,
+      "fn": 72,
+      "tn": 13047,
+      "precision": 0.18333333333333332,
+      "recall": 0.23404255319148937,
+      "f1": 0.205607476635514,
+      "specificity": 0.9925446937999239,
+      "fpr": 0.007455306200076075,
+      "n_universe": 13239,
+      "n_actual_positives": 94,
+      "n_predicted_positives": 120
+    },
+    {
+      "detector": "rule_based",
+      "level": "missing_observation",
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 4413,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "n_universe": 4416,
+      "n_actual_positives": 3,
+      "n_predicted_positives": 3
+    },
+    {
+      "detector": "isolation_forest",
+      "level": "row",
+      "tp": 1,
+      "fp": 4,
+      "fn": 93,
+      "tn": 4315,
+      "precision": 0.2,
+      "recall": 0.010638297872340425,
+      "f1": 0.020202020202020204,
+      "specificity": 0.999073859689743,
+      "fpr": 0.0009261403102570039,
+      "n_universe": 4413,
+      "n_actual_positives": 94,
+      "n_predicted_positives": 5
+    },
+    {
+      "detector": "isolation_forest",
+      "level": "cell",
+      "tp": 1,
+      "fp": 14,
+      "fn": 93,
+      "tn": 13131,
+      "precision": 0.06666666666666667,
+      "recall": 0.010638297872340425,
+      "f1": 0.018348623853211007,
+      "specificity": 0.998934956257132,
+      "fpr": 0.0010650437428680107,
+      "n_universe": 13239,
+      "n_actual_positives": 94,
+      "n_predicted_positives": 15
+    },
+    {
+      "detector": "isolation_forest",
+      "level": "missing_observation",
+      "tp": 0,
+      "fp": 0,
+      "fn": 3,
+      "tn": 4413,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "specificity": 1.0,
+      "fpr": 0.0,
+      "n_universe": 4416,
+      "n_actual_positives": 3,
+      "n_predicted_positives": 0
+    }
+  ],
+  "confusion_matrices": {
+    "rule_based": {
+      "row": {
+        "tp": 23,
+        "fp": 94,
+        "fn": 71,
+        "tn": 4225
+      },
+      "cell": {
+        "tp": 22,
+        "fp": 98,
+        "fn": 72,
+        "tn": 13047
+      },
+      "missing_observation": {
+        "tp": 3,
+        "fp": 0,
+        "fn": 0,
+        "tn": 4413
+      }
+    },
+    "isolation_forest": {
+      "row": {
+        "tp": 1,
+        "fp": 4,
+        "fn": 93,
+        "tn": 4315
+      },
+      "cell": {
+        "tp": 1,
+        "fp": 14,
+        "fn": 93,
+        "tn": 13131
+      },
+      "missing_observation": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 3,
+        "tn": 4413
+      }
+    }
+  },
+  "detection_delay": {
+    "rule_based": {
+      "n_events_evaluated": 17,
+      "n_detected": 11,
+      "detection_rate": 0.6470588235294118,
+      "mean_delay_hours": 1.3636363636363635,
+      "delays": [
+        {
+          "detector": "rule_based",
+          "event_id": "E002",
+          "fault_type": "spike_up",
+          "onset": "2024-08-27 13:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-08-27 13:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E006",
+          "fault_type": "spike_down",
+          "onset": "2024-07-11 16:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-07-11 16:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E007",
+          "fault_type": "spike_down",
+          "onset": "2024-09-26 06:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-09-26 06:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E008",
+          "fault_type": "spike_down",
+          "onset": "2024-09-19 14:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-09-19 14:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E009",
+          "fault_type": "spike_down",
+          "onset": "2024-07-06 20:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-07-06 20:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E010",
+          "fault_type": "spike_down",
+          "onset": "2024-11-03 08:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-11-03 08:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E012",
+          "fault_type": "drift",
+          "onset": "2024-10-12 07:00:00",
+          "n_faulted_timestamps": 24,
+          "detected": true,
+          "first_detection": "2024-10-12 21:00:00",
+          "delay_hours": 14.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E013",
+          "fault_type": "drift",
+          "onset": "2024-10-27 13:00:00",
+          "n_faulted_timestamps": 17,
+          "detected": true,
+          "first_detection": "2024-10-27 14:00:00",
+          "delay_hours": 1.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E015",
+          "fault_type": "flatline",
+          "onset": "2024-07-21 20:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E016",
+          "fault_type": "flatline",
+          "onset": "2024-11-09 22:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E017",
+          "fault_type": "flatline",
+          "onset": "2024-08-19 00:00:00",
+          "n_faulted_timestamps": 7,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E018",
+          "fault_type": "noise",
+          "onset": "2024-09-13 05:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E019",
+          "fault_type": "noise",
+          "onset": "2024-12-21 04:00:00",
+          "n_faulted_timestamps": 3,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E020",
+          "fault_type": "noise",
+          "onset": "2024-09-04 23:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E022",
+          "fault_type": "missing_block",
+          "onset": "2024-07-01 02:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": true,
+          "first_detection": "2024-07-01 02:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E024",
+          "fault_type": "missing_block",
+          "onset": "2024-12-03 09:00:00",
+          "n_faulted_timestamps": 7,
+          "detected": true,
+          "first_detection": "2024-12-03 09:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "rule_based",
+          "event_id": "E025",
+          "fault_type": "communication_gap",
+          "onset": "2024-12-20 00:00:00",
+          "n_faulted_timestamps": 3,
+          "detected": true,
+          "first_detection": "2024-12-20 00:00:00",
+          "delay_hours": 0.0
+        }
+      ]
+    },
+    "isolation_forest": {
+      "n_events_evaluated": 17,
+      "n_detected": 1,
+      "detection_rate": 0.058823529411764705,
+      "mean_delay_hours": 0.0,
+      "delays": [
+        {
+          "detector": "isolation_forest",
+          "event_id": "E002",
+          "fault_type": "spike_up",
+          "onset": "2024-08-27 13:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E006",
+          "fault_type": "spike_down",
+          "onset": "2024-07-11 16:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E007",
+          "fault_type": "spike_down",
+          "onset": "2024-09-26 06:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E008",
+          "fault_type": "spike_down",
+          "onset": "2024-09-19 14:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E009",
+          "fault_type": "spike_down",
+          "onset": "2024-07-06 20:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": true,
+          "first_detection": "2024-07-06 20:00:00",
+          "delay_hours": 0.0
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E010",
+          "fault_type": "spike_down",
+          "onset": "2024-11-03 08:00:00",
+          "n_faulted_timestamps": 1,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E012",
+          "fault_type": "drift",
+          "onset": "2024-10-12 07:00:00",
+          "n_faulted_timestamps": 24,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E013",
+          "fault_type": "drift",
+          "onset": "2024-10-27 13:00:00",
+          "n_faulted_timestamps": 17,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E015",
+          "fault_type": "flatline",
+          "onset": "2024-07-21 20:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E016",
+          "fault_type": "flatline",
+          "onset": "2024-11-09 22:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E017",
+          "fault_type": "flatline",
+          "onset": "2024-08-19 00:00:00",
+          "n_faulted_timestamps": 7,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E018",
+          "fault_type": "noise",
+          "onset": "2024-09-13 05:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E019",
+          "fault_type": "noise",
+          "onset": "2024-12-21 04:00:00",
+          "n_faulted_timestamps": 3,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E020",
+          "fault_type": "noise",
+          "onset": "2024-09-04 23:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E022",
+          "fault_type": "missing_block",
+          "onset": "2024-07-01 02:00:00",
+          "n_faulted_timestamps": 6,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E024",
+          "fault_type": "missing_block",
+          "onset": "2024-12-03 09:00:00",
+          "n_faulted_timestamps": 7,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        },
+        {
+          "detector": "isolation_forest",
+          "event_id": "E025",
+          "fault_type": "communication_gap",
+          "onset": "2024-12-20 00:00:00",
+          "n_faulted_timestamps": 3,
+          "detected": false,
+          "first_detection": null,
+          "delay_hours": null
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "Synthetic faults approximate selected scenarios; these metrics do not establish operational performance on real AWS data.",
+    "Injected magnitudes (e.g. 10-25 unit spikes vs jump thresholds 5/20/5) make some faults easier than real sensor failures.",
+    "pres provenance/units remain UNCONFIRMED; pressure-based flags are screening hits only.",
+    "contamination=0.01 sets the training-period threshold - it does not guarantee 1% of held-out rows are flagged, because test-period scores follow a different distribution.",
+    "Per-type samples with n<20 (spike_up, spike_down, ...) are not statistically conclusive."
+  ]
+}

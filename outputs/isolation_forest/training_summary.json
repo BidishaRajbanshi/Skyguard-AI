@@ -1,0 +1,21 @@
+{
+  "n_train_rows": 4368,
+  "train_time_min": "2024-01-01 00:00:00",
+  "train_time_max": "2024-06-30 23:00:00",
+  "feature_columns": [
+    "temp",
+    "rhum",
+    "pres"
+  ],
+  "params": {
+    "random_state": 42,
+    "n_estimators": 200,
+    "contamination": 0.01
+  },
+  "training_data": "pristine dataset, earlier period (no synthetic faults by construction; genuine historical faults unknown)",
+  "labels_used": false,
+  "n_flagged_in_training": 44,
+  "contamination_note": "contamination sets the decision threshold: scikit-learn assumes this fraction of TRAINING rows are anomalies. It is an assumption we choose, NOT a measured fault rate - real AWS fault prevalence is unknown. It affects which scores count as anomalies, not the anomaly scores themselves.",
+  "score_note": "raw_score (sklearn score_samples): lower = more anomalous. anomaly_score = -raw_score: higher = more anomalous (our display order).",
+  "pres_note": "pres provenance UNCONFIRMED - see src/config.py"
+}

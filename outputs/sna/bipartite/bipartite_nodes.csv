@@ -1,0 +1,16 @@
+node_id,bipartition,node_type,var_name,units,measured,description
+INI0000VOBL,0,station,,,,
+INI0000VOMM,0,station,,,,
+INI0000VOHS,0,station,,,,
+INI0000VOCI,0,station,,,,
+INI0000VOTV,0,station,,,,
+INI0000VOCL,0,station,,,,
+INI0000VOMY,0,station,,,,
+INI0000VOGO,0,station,,,,
+INI0000VOTK,0,station,,,,
+INI0000VOAR,0,station,,,,
+INI0000VOSM,0,station,,,,
+INI0000VOTP,0,station,,,,
+temp,1,variable,Temperature,degC,direct,Air temperature (2 m)
+rhum,1,variable,Relative humidity,percent,derived_or_direct,Relative humidity; derived (Code D) from temperature + dew point where applicable
+pressure_altimeter_hpa,1,variable,Pressure (altimeter),hPa,direct,"Pressure reduced to mean sea level (altimeter column, hPa)"

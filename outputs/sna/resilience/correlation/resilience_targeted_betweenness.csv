@@ -1,0 +1,7 @@
+scenario,removal_step,station_removed,n_nodes_remaining,n_edges_remaining,n_components,largest_component_size,largest_component_frac_original,largest_component_frac_remaining,avg_shortest_path_length
+targeted_betweenness_centrality,0,,12,63,1,12,1.0,1.0,1.0455
+targeted_betweenness_centrality,1,INI0000VOAR,11,52,1,11,0.9167,1.0,1.0545
+targeted_betweenness_centrality,2,INI0000VOBL,10,42,1,10,0.8333,1.0,1.0667
+targeted_betweenness_centrality,3,INI0000VOCI,9,33,1,9,0.75,1.0,1.0833
+targeted_betweenness_centrality,4,INI0000VOCL,8,25,1,8,0.6667,1.0,1.1071
+targeted_betweenness_centrality,5,INI0000VOGO,7,19,1,7,0.5833,1.0,1.0952

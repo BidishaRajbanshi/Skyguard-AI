@@ -1,0 +1,7 @@
+snapshot_1,snapshot_2,same_node_set,n_edges_1,n_edges_2,edge_diff,edges_added,edges_removed,edges_common,jaccard_similarity,graph_edit_distance,is_isomorphic
+Q1_JanMar,Q2_AprJun,True,65,59,6,0,6,59,0.9077,6.0,False
+Q1_JanMar,Q3_JulSep,True,65,47,18,0,18,47,0.7231,18.0,False
+Q1_JanMar,Q4_OctDec,True,65,49,16,0,16,49,0.7538,16.0,False
+Q2_AprJun,Q3_JulSep,True,59,47,12,0,12,47,0.7966,12.0,False
+Q2_AprJun,Q4_OctDec,True,59,49,10,3,13,46,0.7419,16.0,False
+Q3_JulSep,Q4_OctDec,True,47,49,2,11,9,38,0.6552,20.0,False

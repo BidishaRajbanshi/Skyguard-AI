@@ -1,0 +1,4 @@
+variable_id,variable_name,units,measured,n_stations_observing,total_observations,mean_coverage_across_stations,min_coverage_across_stations,max_coverage_across_stations
+temp,Temperature,degC,direct,12,147357,0.9994048155520509,0.9968066814050602,1.0
+rhum,Relative humidity,percent,derived_or_direct,12,147365,0.9993567079564363,0.9964636542239685,1.0
+pressure_altimeter_hpa,Pressure (altimeter),hPa,direct,12,147284,0.9992774570483074,0.9965610415131417,1.0

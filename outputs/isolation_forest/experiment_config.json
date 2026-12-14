@@ -1,0 +1,30 @@
+{
+  "model_params": {
+    "random_state": 42,
+    "n_estimators": 200,
+    "contamination": 0.01,
+    "features": [
+      "temp",
+      "rhum",
+      "pres"
+    ]
+  },
+  "split": {
+    "train_end_exclusive": "2024-06-30 23:00:00",
+    "train": {
+      "n_rows": 4368,
+      "time_min": "2024-01-01 00:00:00",
+      "time_max": "2024-06-30 23:00:00"
+    },
+    "test": {
+      "n_rows": 4416,
+      "time_min": "2024-07-01 00:00:00",
+      "time_max": "2024-12-31 23:00:00"
+    },
+    "split_rule": "train = time <= train_end; test = time > train_end",
+    "leakage_note": "Chronological splitting keeps training strictly earlier than the test period, but it does not eliminate every leakage channel (e.g. shared seasonal drift, or preprocessing statistics that would change if the split moved)."
+  },
+  "data_source": "C:\\Users\\vidis\\Desktop\\SkyGuard-AI\\data\\skyguard_cleaned_data.csv",
+  "features_are_measurements_only": true,
+  "ground_truth_labels_used": false
+}

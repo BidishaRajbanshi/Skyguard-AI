@@ -1,0 +1,7 @@
+scenario,removal_step,station_removed,n_nodes_remaining,n_edges_remaining,n_components,largest_component_size,largest_component_frac_original,largest_component_frac_remaining,avg_shortest_path_length
+targeted_degree,0,,12,32,1,12,1.0,1.0,1.6061
+targeted_degree,1,INI0000VOAR,11,27,1,11,0.9167,1.0,1.6
+targeted_degree,2,INI0000VOBL,10,20,1,10,0.8333,1.0,1.6667
+targeted_degree,3,INI0000VOCI,9,16,1,9,0.75,1.0,1.6111
+targeted_degree,4,INI0000VOCL,8,11,1,8,0.6667,1.0,1.75
+targeted_degree,5,INI0000VOGO,7,9,1,7,0.5833,1.0,1.7143

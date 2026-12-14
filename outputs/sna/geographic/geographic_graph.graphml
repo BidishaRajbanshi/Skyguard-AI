@@ -1,0 +1,312 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="weight" attr.type="double"/>
+<key id="d12" for="edge" attr.name="distance_km" attr.type="double"/>
+<key id="d11" for="node" attr.name="pressure_coverage_frac" attr.type="double"/>
+<key id="d10" for="node" attr.name="rhum_coverage_frac" attr.type="double"/>
+<key id="d9" for="node" attr.name="temp_coverage_frac" attr.type="double"/>
+<key id="d8" for="node" attr.name="pressure_obs" attr.type="long"/>
+<key id="d7" for="node" attr.name="rhum_obs" attr.type="long"/>
+<key id="d6" for="node" attr.name="temp_obs" attr.type="long"/>
+<key id="d5" for="node" attr.name="n_hour_bins" attr.type="long"/>
+<key id="d4" for="node" attr.name="elevation_m" attr.type="double"/>
+<key id="d3" for="node" attr.name="longitude" attr.type="double"/>
+<key id="d2" for="node" attr.name="latitude" attr.type="double"/>
+<key id="d1" for="node" attr.name="station_name" attr.type="string"/>
+<key id="d0" for="node" attr.name="station_id" attr.type="string"/>
+<graph edgedefault="undirected"><node id="INI0000VOBL">
+  <data key="d0">INI0000VOBL</data>
+  <data key="d1">Bangalore Intl Airport</data>
+  <data key="d2">13.2</data>
+  <data key="d3">77.7</data>
+  <data key="d4">915.0</data>
+  <data key="d5">8719</data>
+  <data key="d6">17396</data>
+  <data key="d7">17396</data>
+  <data key="d8">17396</data>
+  <data key="d9">0.9998853079481592</data>
+  <data key="d10">0.9998853079481592</data>
+  <data key="d11">0.9998853079481592</data>
+</node>
+<node id="INI0000VOMM">
+  <data key="d0">INI0000VOMM</data>
+  <data key="d1">Chennai Intl</data>
+  <data key="d2">12.9944</data>
+  <data key="d3">80.1805</data>
+  <data key="d4">15.8</data>
+  <data key="d5">8724</data>
+  <data key="d6">17395</data>
+  <data key="d7">17396</data>
+  <data key="d8">17367</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+  <data key="d11">0.9983952315451627</data>
+</node>
+<node id="INI0000VOHS">
+  <data key="d0">INI0000VOHS</data>
+  <data key="d1">Hyderabad Intl Airport</data>
+  <data key="d2">17.2333</data>
+  <data key="d3">78.4167</data>
+  <data key="d4">617.0</data>
+  <data key="d5">8642</data>
+  <data key="d6">16262</data>
+  <data key="d7">16264</data>
+  <data key="d8">16264</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+  <data key="d11">1.0</data>
+</node>
+<node id="INI0000VOCI">
+  <data key="d0">INI0000VOCI</data>
+  <data key="d1">Cochin Intl</data>
+  <data key="d2">10.152</data>
+  <data key="d3">76.4019</data>
+  <data key="d4">9.1</data>
+  <data key="d5">8668</data>
+  <data key="d6">16363</data>
+  <data key="d7">16371</data>
+  <data key="d8">16299</data>
+  <data key="d9">0.9996538994000923</data>
+  <data key="d10">1.0</data>
+  <data key="d11">0.998846331333641</data>
+</node>
+<node id="INI0000VOTV">
+  <data key="d0">INI0000VOTV</data>
+  <data key="d1">Thiruvananthapuram Intl</data>
+  <data key="d2">8.4821</data>
+  <data key="d3">76.9201</data>
+  <data key="d4">4.6</data>
+  <data key="d5">8717</data>
+  <data key="d6">17517</data>
+  <data key="d7">17524</data>
+  <data key="d8">17514</data>
+  <data key="d9">0.9997705632671791</data>
+  <data key="d10">1.0</data>
+  <data key="d11">0.9995411265343581</data>
+</node>
+<node id="INI0000VOCL">
+  <data key="d0">INI0000VOCL</data>
+  <data key="d1">Calicut</data>
+  <data key="d2">11.1368</data>
+  <data key="d3">75.9553</data>
+  <data key="d4">104.2</data>
+  <data key="d5">8718</data>
+  <data key="d6">17480</data>
+  <data key="d7">17481</data>
+  <data key="d8">17479</data>
+  <data key="d9">0.9997705895847672</data>
+  <data key="d10">0.9998852947923835</data>
+  <data key="d11">0.9995411791695343</data>
+</node>
+<node id="INI0000VOMY">
+  <data key="d0">INI0000VOMY</data>
+  <data key="d1">Mysore</data>
+  <data key="d2">12.3</data>
+  <data key="d3">76.7</data>
+  <data key="d4">767.0</data>
+  <data key="d5">4200</data>
+  <data key="d6">7609</data>
+  <data key="d7">7608</data>
+  <data key="d8">7614</data>
+  <data key="d9">0.9997619047619047</data>
+  <data key="d10">0.9995238095238095</data>
+  <data key="d11">1.0</data>
+</node>
+<node id="INI0000VOGO">
+  <data key="d0">INI0000VOGO</data>
+  <data key="d1">Goa Intl</data>
+  <data key="d2">15.3808</data>
+  <data key="d3">73.8314</data>
+  <data key="d4">56.1</data>
+  <data key="d5">7635</data>
+  <data key="d6">10617</data>
+  <data key="d7">10607</data>
+  <data key="d8">10635</data>
+  <data key="d9">0.9973804846103471</data>
+  <data key="d10">0.9964636542239685</data>
+  <data key="d11">0.9985592665356909</data>
+</node>
+<node id="INI0000VOTK">
+  <data key="d0">INI0000VOTK</data>
+  <data key="d1">Tuticorin</data>
+  <data key="d2">8.7167</data>
+  <data key="d3">78.0333</data>
+  <data key="d4">25.9</data>
+  <data key="d5">4426</data>
+  <data key="d6">6677</data>
+  <data key="d7">6677</data>
+  <data key="d8">6676</data>
+  <data key="d9">1.0</data>
+  <data key="d10">1.0</data>
+  <data key="d11">1.0</data>
+</node>
+<node id="INI0000VOAR">
+  <data key="d0">INI0000VOAR</data>
+  <data key="d1">Arkonam</data>
+  <data key="d2">13.0712</data>
+  <data key="d3">79.6912</data>
+  <data key="d4">80.8</data>
+  <data key="d5">4071</data>
+  <data key="d6">4081</data>
+  <data key="d7">4081</data>
+  <data key="d8">4079</data>
+  <data key="d9">0.9968066814050602</data>
+  <data key="d10">0.9968066814050602</data>
+  <data key="d11">0.9965610415131417</data>
+</node>
+<node id="INI0000VOSM">
+  <data key="d0">INI0000VOSM</data>
+  <data key="d1">Salem</data>
+  <data key="d2">11.7833</data>
+  <data key="d3">78.0656</data>
+  <data key="d4">307.2</data>
+  <data key="d5">3518</data>
+  <data key="d6">5732</data>
+  <data key="d7">5732</data>
+  <data key="d8">5732</data>
+  <data key="d9">1.0</data>
+  <data key="d10">0.9997157475838545</data>
+  <data key="d11">1.0</data>
+</node>
+<node id="INI0000VOTP">
+  <data key="d0">INI0000VOTP</data>
+  <data key="d1">Tirupati</data>
+  <data key="d2">13.6325</data>
+  <data key="d3">79.5433</data>
+  <data key="d4">106.7</data>
+  <data key="d5">5826</data>
+  <data key="d6">10228</data>
+  <data key="d7">10228</data>
+  <data key="d8">10229</data>
+  <data key="d9">0.9998283556470993</data>
+  <data key="d10">1.0</data>
+  <data key="d11">1.0</data>
+</node>
+<edge source="INI0000VOBL" target="INI0000VOMY">
+  <data key="d12">147.57011167040486</data>
+  <data key="d13">0.006776439948988327</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOSM">
+  <data key="d12">162.4529832243623</data>
+  <data key="d13">0.006155627186106576</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOTP">
+  <data key="d12">205.08967440410672</data>
+  <data key="d13">0.0048759158787760794</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOAR">
+  <data key="d12">216.09291167084962</data>
+  <data key="d13">0.0046276390663067615</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOMM">
+  <data key="d12">269.61429109178215</data>
+  <data key="d13">0.0037090022044105214</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOHS">
+  <data key="d12">455.02488574910564</data>
+  <data key="d13">0.002197681997883927</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOCL">
+  <data key="d12">297.6449164089522</data>
+  <data key="d13">0.0033597079770918714</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOGO">
+  <data key="d12">482.22967304026383</data>
+  <data key="d13">0.002073700678134141</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOAR">
+  <data key="d12">53.68976835115472</data>
+  <data key="d13">0.01862552271523244</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOTP">
+  <data key="d12">98.93612799868578</data>
+  <data key="d13">0.010107531194401337</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOSM">
+  <data key="d12">266.2531181785052</data>
+  <data key="d13">0.003755824558379691</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOHS">
+  <data key="d12">507.93320572622366</data>
+  <data key="d13">0.001968762799372878</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOTP">
+  <data key="d12">418.1974237525522</data>
+  <data key="d13">0.0023912151132516324</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOAR">
+  <data key="d12">482.5870510256517</data>
+  <data key="d13">0.0020721650070690467</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOGO">
+  <data key="d12">530.9048064412594</data>
+  <data key="d13">0.0018835768444123934</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOCL">
+  <data key="d12">119.8883189692303</data>
+  <data key="d13">0.008341096185164236</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOTV">
+  <data key="d12">194.19509364636642</data>
+  <data key="d13">0.005149460685247909</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOTK">
+  <data key="d12">239.77666269173935</data>
+  <data key="d13">0.004170547662036717</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOMY">
+  <data key="d12">241.04950603810974</data>
+  <data key="d13">0.004148525406403035</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOTK">
+  <data key="d12">125.13981135201608</data>
+  <data key="d13">0.007991062070463073</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOCL">
+  <data key="d12">313.54400598834167</data>
+  <data key="d13">0.0031893449751904442</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOSM">
+  <data key="d12">387.8954283050979</data>
+  <data key="d13">0.0025780144003487797</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOMY">
+  <data key="d12">152.65407495425885</data>
+  <data key="d13">0.006550758637131955</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOSM">
+  <data key="d12">240.94870780138314</data>
+  <data key="d13">0.004150260896291304</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOGO">
+  <data key="d12">524.8937748662519</data>
+  <data key="d13">0.0019051473800671573</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOTK">
+  <data key="d12">352.43665234096085</data>
+  <data key="d13">0.0028373893389288052</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOSM">
+  <data key="d12">159.23273704225335</data>
+  <data key="d13">0.006280115625561621</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOGO">
+  <data key="d12">461.7875920046596</data>
+  <data key="d13">0.002165497768484671</data>
+</edge>
+<edge source="INI0000VOTK" target="INI0000VOSM">
+  <data key="d12">341.00914370770823</data>
+  <data key="d13">0.002932472687175619</data>
+</edge>
+<edge source="INI0000VOAR" target="INI0000VOTP">
+  <data key="d12">64.43228350860046</data>
+  <data key="d13">0.015520170100234293</data>
+</edge>
+<edge source="INI0000VOAR" target="INI0000VOSM">
+  <data key="d12">227.30494294380074</data>
+  <data key="d13">0.0043993763930036565</data>
+</edge>
+<edge source="INI0000VOSM" target="INI0000VOTP">
+  <data key="d12">260.71053949434497</data>
+  <data key="d13">0.0038356715533615425</data>
+</edge>
+</graph></graphml>

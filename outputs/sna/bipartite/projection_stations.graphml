@@ -1,0 +1,251 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d2" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="bipartition" attr.type="long"/>
+<graph edgedefault="undirected"><node id="INI0000VOBL">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOMM">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOHS">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOCI">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOTV">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOCL">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOMY">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOGO">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOTK">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOAR">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOSM">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<node id="INI0000VOTP">
+  <data key="d0">0</data>
+  <data key="d1">station</data>
+</node>
+<edge source="INI0000VOBL" target="INI0000VOMY">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOMM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOHS">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOTV">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOCL">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOBL" target="INI0000VOCI">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOMY">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOHS">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOTV">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOCL">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMM" target="INI0000VOCI">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOMY">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOTV">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOCL">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOHS" target="INI0000VOCI">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOMY">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOTV">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCI" target="INI0000VOCL">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOMY">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTV" target="INI0000VOCL">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOMY">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOCL" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOGO">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOMY" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOGO" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOGO" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOGO" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOGO" target="INI0000VOTK">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTK" target="INI0000VOAR">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTK" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOTK" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOAR" target="INI0000VOSM">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOAR" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+<edge source="INI0000VOSM" target="INI0000VOTP">
+  <data key="d2">3</data>
+</edge>
+</graph></graphml>

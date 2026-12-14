@@ -1,0 +1,7 @@
+scenario,removal_step,station_removed,n_nodes_remaining,n_edges_remaining,n_components,largest_component_size,largest_component_frac_original,largest_component_frac_remaining,avg_shortest_path_length
+random,0,,12,32,1,12,1.0,1.0,1.6061
+random,1,,11,26,1,11,0.9167,1.0,1.6509
+random,2,,10,21,1,10,0.8333,1.0,1.6667
+random,3,,9,16,1,9,0.75,1.0,1.7944
+random,4,,8,11,1,7,0.6333,0.95,1.7524
+random,5,,7,8,1,6,0.5167,0.8857,1.6143

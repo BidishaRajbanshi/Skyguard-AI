@@ -1,0 +1,27 @@
+level,detector,fault_type,n_actual,n_detected,missed,precision,recall,f1,specificity,fpr,note
+row,rule_based,drift,41,4,37,0.03418803418803419,0.0975609756097561,0.05063291139240506,0.9741537053979872,0.02584629460201281,one-vs-rest; small samples are not conclusive
+row,rule_based,flatline,19,0,19,0.0,0.0,0.0,0.9733727810650887,0.026627218934911243,one-vs-rest; small samples are not conclusive
+row,rule_based,missing_block,13,13,0,0.1111111111111111,1.0,0.19999999999999998,0.9763636363636363,0.023636363636363636,one-vs-rest; small samples are not conclusive
+row,rule_based,noise,15,0,15,0.0,0.0,0.0,0.9733969986357435,0.02660300136425648,one-vs-rest; small samples are not conclusive
+row,rule_based,spike_down,5,5,0,0.042735042735042736,1.0,0.08196721311475409,0.9745916515426497,0.025408348457350273,one-vs-rest; small samples are not conclusive
+row,rule_based,spike_up,1,1,0,0.008547008547008548,1.0,0.016949152542372885,0.9737080689029919,0.02629193109700816,one-vs-rest; small samples are not conclusive
+cell,rule_based,drift,41,3,38,0.025,0.07317073170731707,0.03726708074534161,0.9911350204576451,0.008864979542354903,one-vs-rest; small samples are not conclusive
+cell,rule_based,flatline,19,0,19,0.0,0.0,0.0,0.9909228441754917,0.009077155824508321,one-vs-rest; small samples are not conclusive
+cell,rule_based,missing_block,13,13,0,0.10833333333333334,1.0,0.19548872180451127,0.9919098744896416,0.008090125510358386,one-vs-rest; small samples are not conclusive
+cell,rule_based,noise,15,0,15,0.0,0.0,0.0,0.9909255898366606,0.009074410163339383,one-vs-rest; small samples are not conclusive
+cell,rule_based,spike_down,5,5,0,0.041666666666666664,1.0,0.07999999999999999,0.991310261447786,0.008689738552213994,one-vs-rest; small samples are not conclusive
+cell,rule_based,spike_up,1,1,0,0.008333333333333333,1.0,0.01652892561983471,0.9910107266958755,0.00898927330412449,one-vs-rest; small samples are not conclusive
+missing_observation,rule_based,communication_gap,3,3,0,1.0,1.0,1.0,1.0,0.0,one-vs-rest; small samples are not conclusive
+row,isolation_forest,drift,41,0,41,0.0,0.0,0.0,0.9988563586459286,0.0011436413540713633,one-vs-rest; small samples are not conclusive
+row,isolation_forest,flatline,19,0,19,0.0,0.0,0.0,0.9988620846609012,0.001137915339098771,one-vs-rest; small samples are not conclusive
+row,isolation_forest,missing_block,13,0,13,0.0,0.0,0.0,0.9988636363636364,0.0011363636363636363,one-vs-rest; small samples are not conclusive
+row,isolation_forest,noise,15,0,15,0.0,0.0,0.0,0.9988631195998181,0.001136880400181901,one-vs-rest; small samples are not conclusive
+row,isolation_forest,spike_down,5,1,4,0.2,0.2,0.20000000000000004,0.9990925589836661,0.0009074410163339383,one-vs-rest; small samples are not conclusive
+row,isolation_forest,spike_up,1,0,1,0.0,0.0,0.0,0.9988667271078876,0.0011332728921124207,one-vs-rest; small samples are not conclusive
+cell,isolation_forest,drift,41,0,41,0.0,0.0,0.0,0.9988634641612365,0.001136535838763449,one-vs-rest; small samples are not conclusive
+cell,isolation_forest,flatline,19,0,19,0.0,0.0,0.0,0.9988653555219364,0.0011346444780635401,one-vs-rest; small samples are not conclusive
+cell,isolation_forest,missing_block,13,0,13,0.0,0.0,0.0,0.9988658702555573,0.0011341297444427642,one-vs-rest; small samples are not conclusive
+cell,isolation_forest,noise,15,0,15,0.0,0.0,0.0,0.9988656987295825,0.001134301270417423,one-vs-rest; small samples are not conclusive
+cell,isolation_forest,spike_down,5,1,4,0.06666666666666667,0.2,0.1,0.9989421187849479,0.0010578812150521385,one-vs-rest; small samples are not conclusive
+cell,isolation_forest,spike_up,1,0,1,0.0,0.0,0.0,0.9988668983230096,0.001133101676990482,one-vs-rest; small samples are not conclusive
+missing_observation,isolation_forest,communication_gap,3,0,3,0.0,0.0,0.0,1.0,0.0,one-vs-rest; small samples are not conclusive

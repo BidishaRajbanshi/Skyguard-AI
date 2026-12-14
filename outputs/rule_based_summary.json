@@ -1,0 +1,30 @@
+{
+  "n_rows": 8784,
+  "n_rows_flagged": 265,
+  "n_records": 287,
+  "by_rule": {
+    "sudden_change": 287
+  },
+  "by_variable": {
+    "pres": 213,
+    "rhum": 53,
+    "temp": 21
+  },
+  "by_severity": {
+    "medium": 287
+  },
+  "n_missing_intervals": 0,
+  "missing_intervals_sample": [],
+  "n_irregular_intervals": 0,
+  "irregular_intervals_sample": [],
+  "severity_definition": {
+    "high": "physically impossible value - unusable without correction",
+    "medium": "value missing/unparseable, or an extreme single-interval step - review",
+    "low": "pattern-based candidate (e.g. flatline) that may be natural - review when persistent"
+  },
+  "notes": [
+    "Flags are screening hits, not confirmed sensor faults.",
+    "pres units/provenance UNCONFIRMED - see src/config.py FIELD_METADATA.",
+    "Severity = data usability impact, not probability of sensor failure."
+  ]
+}
