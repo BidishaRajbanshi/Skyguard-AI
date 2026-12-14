@@ -1,0 +1,9 @@
+# SkyGuard AI - pinned dependencies (Stage 2)
+# Environment these versions were verified on: Python 3.13.3, Windows 11.
+pandas==2.3.2
+numpy==2.3.3
+scikit-learn==1.7.2   # needed from Stage 5 (Isolation Forest); pinned now for reproducibility
+pytest==9.1.1         # Stage 2 tests
+streamlit==1.49.1     # Stage 7 dashboard (app.py); verified on Python 3.13.3, Windows 11
+matplotlib==3.10.6    # Stage 6 evaluation plots; optional at runtime (reporting degrades gracefully)
+networkx==3.7         # Stage 2 SNA extension: graph construction and analysis
